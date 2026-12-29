@@ -1,0 +1,2 @@
+variant,decoder,A1b_f05,B_f05,B_precision,B_recall,B_singleton_acc,B_f05_US,B_f05_India,B_empty_addr_found_pct
+1+2 + HN v2 (replaces v1),threshold tau=0.8 delta=0.0,0.98956,0.98952,0.99855,0.96962,0.99496,0.98907,0.9902,51.34864

@@ -1,0 +1,15 @@
+stage,ambiguity,n,pct_of_empty_fn
+FN1 blocker miss,2-3 owners,327,2.0135467980295565
+FN1 blocker miss,4+ owners,1525,9.39039408866995
+FN1 blocker miss,unique,890,5.480295566502463
+FN2 outside CE shortlist,2-3 owners,157,0.9667487684729064
+FN2 outside CE shortlist,4+ owners,1013,6.237684729064039
+FN2 outside CE shortlist,unique,354,2.1798029556650245
+FN3 score below tau,2-3 owners,1976,12.167487684729062
+FN3 score below tau,4+ owners,520,3.2019704433497536
+FN3 score below tau,unique,1930,11.88423645320197
+FN4 margin below delta,2-3 owners,2,0.01231527093596059
+FN4 margin below delta,unique,4,0.02463054187192118
+FN5 wrong owner wins,2-3 owners,2390,14.716748768472906
+FN5 wrong owner wins,4+ owners,3802,23.411330049261082
+FN5 wrong owner wins,unique,1350,8.312807881773399

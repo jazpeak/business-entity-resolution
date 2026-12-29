@@ -1,0 +1,14 @@
+{
+  "large_mean_shift": false,
+  "logloss_worsening": false,
+  "country_specific_movement": false,
+  "negative_tail_inflation": false,
+  "major_owner_churn": false,
+  "values": {
+    "max_mean_shift": 0.0001806318759918213,
+    "max_logloss_worsen": -0.0005446244031190872,
+    "max_country_delta_difference": 0.00015364587306976318,
+    "max_negative_q99_increase": 0.0015839636325836182,
+    "owner_churn": 0.0018433305728461729
+  }
+}

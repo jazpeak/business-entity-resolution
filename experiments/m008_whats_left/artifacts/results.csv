@@ -1,0 +1,5 @@
+variant,decoder,A1b_f05,B_f05,B_precision,B_recall,B_singleton_acc,B_f05_US,B_f05_India,B_empty_addr_found_pct
+M006 reproduction (top-5 shortlist),threshold tau=0.7 delta=0.2,0.98754,0.98761,0.99634,0.96375,0.99212,0.98721,0.98821,49.18256
+"1: wider shortlist (top-10, p>=0.01)",threshold tau=0.7 delta=0.15,0.98907,0.98912,0.99769,0.97074,0.99163,0.98861,0.98989,52.77106
+2: top-5 + name-only CE,threshold tau=0.65 delta=0.25,0.98752,0.98773,0.99609,0.96474,0.99147,0.98738,0.98826,49.63997
+1+2: wider shortlist + name-only CE,threshold tau=0.75 delta=0.05,0.98926,0.98924,0.99811,0.97003,0.99334,0.98869,0.99007,52.02739

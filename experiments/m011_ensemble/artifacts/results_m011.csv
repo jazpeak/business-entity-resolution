@@ -1,0 +1,3 @@
+variant,decoder,A1b_f05,B_f05,B_precision,B_recall,B_singleton_acc,B_f05_US,B_f05_India,B_empty_addr_found_pct
+M009 (1+2 + HN v2),threshold tau=0.7 delta=0.05,0.98918,0.98925,0.99778,0.97087,0.99196,0.98869,0.99009,52.93336
+M009 + K7 cross-encoder,threshold tau=0.75 delta=0.05,0.98951,0.9895,0.99825,0.9703,0.99415,0.98891,0.99039,52.0746

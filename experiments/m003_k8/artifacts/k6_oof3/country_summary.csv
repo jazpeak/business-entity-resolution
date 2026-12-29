@@ -1,0 +1,9 @@
+ce_part,country,pair_count,positive_count
+A0,India,175392,98858
+A0,US,265098,149191
+A1a,India,177588,99458
+A1a,US,264006,148330
+A1b,India,177420,100018
+A1b,US,265158,149507
+holdoutB,India,524808,296017
+holdoutB,US,797106,447566

@@ -1,0 +1,2 @@
+variant,decoder,A1b_f05,B_f05,B_precision,B_recall,B_singleton_acc,B_f05_US,B_f05_India,B_empty_addr_found_pct
+V5 all on M004 CE,threshold tau=0.7 delta=0.2,0.98754,0.98761,0.99634,0.96375,0.99212,0.98721,0.98821,49.18256

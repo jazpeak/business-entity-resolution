@@ -1,0 +1,4 @@
+variant,decoder,A1b_f05,B_f05,B_precision,B_recall,B_singleton_acc,B_f05_US,B_f05_India,B_empty_addr_found_pct
+best: M015 + bge-more,threshold tau=0.75 delta=0.0,0.99051,0.99046,0.99876,0.9718,0.99553,0.98983,0.9914,52.39332
+best + mmBERT-more,threshold tau=0.7 delta=0.05,0.99085,0.99087,0.99875,0.97311,0.99578,0.99034,0.99167,53.44095
+M015 + mmBERT-more,threshold tau=0.75 delta=0.0,0.99079,0.9907,0.99882,0.97239,0.99586,0.99017,0.9915,52.54678

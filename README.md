@@ -93,7 +93,7 @@ flowchart TD
 5. **XGBoost fusion** (depth 8, 600 rounds) over the cross-encoder scores, `p`, and name / address / house-number (dedicated parser) / competition features → one probability per pair.
 6. **One-owner decoding.** Each aux record goes to its best `S1` when the fused probability ≥ `τ = 0.75` and leads the runner-up by ≥ `δ = 0.0`. One `S1` can own many aux records; each aux record has at most one owner.
 
-See [`docs/methodology.md`](docs/methodology.md) for the full write-up and [`docs/reports/`](docs/reports) for the dated experiment journal behind these choices.
+See [`docs/methodology.md`](docs/methodology.md) for the full write-up [`docs/reports/`](docs/reports) for dated reports on the earlier experiments, and [`experiments/`](experiments) for the code and scores of every experiment.
 
 ---
 
@@ -120,6 +120,7 @@ business-entity-resolution/
 │   └── README.md              # how to fetch the transformer weights
 ├── data/
 │   └── README.md              # where to place the challenge dataset
+├── experiments/              # code and scores of every experiment, including those that did not help
 ├── scripts/
 │   ├── download_models_from_hf.py   # pull the transformer weights
 │   └── upload_models_to_hf.py       # (maintainers) publish the weights

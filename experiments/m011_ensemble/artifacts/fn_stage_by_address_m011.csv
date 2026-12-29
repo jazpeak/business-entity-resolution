@@ -1,0 +1,11 @@
+stage,address,n,pct_of_all_fn
+FN1 blocker miss,empty,2742,12.100617828773169
+FN1 blocker miss,present,2247,9.916151809355693
+FN2 outside CE shortlist,empty,1524,6.725507502206531
+FN2 outside CE shortlist,present,251,1.1076787290379524
+FN3 score below tau,empty,4426,19.532215357458075
+FN3 score below tau,present,3075,13.570167696381288
+FN4 margin below delta,empty,6,0.0264783759929391
+FN4 margin below delta,present,47,0.20741394527802295
+FN5 wrong owner wins,empty,7542,33.28331862312445
+FN5 wrong owner wins,present,800,3.5304501323918798

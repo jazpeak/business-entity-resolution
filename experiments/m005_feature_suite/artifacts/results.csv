@@ -1,0 +1,11 @@
+variant,decoder,A1b_f05,B_f05,B_precision,B_recall,B_singleton_acc,B_f05_US,B_f05_India,B_empty_addr_found_pct
+V0 M003 baseline,threshold tau=0.65 delta=0.35,0.98661,0.98673,0.99581,0.96291,0.99041,0.98633,0.98734,49.21207
+V1 +house numbers,threshold tau=0.65 delta=0.4,0.98686,0.98688,0.99602,0.96277,0.99106,0.98652,0.98743,48.91401
+V2 +street/city,threshold tau=0.65 delta=0.4,0.98662,0.98681,0.99592,0.96271,0.99114,0.9864,0.98743,48.98778
+V3 +IDF name overlap,threshold tau=0.65 delta=0.35,0.98668,0.98682,0.99584,0.96305,0.99098,0.98641,0.98744,49.31535
+V4 +address/number competition,threshold tau=0.7 delta=0.3,0.98728,0.98726,0.99622,0.96326,0.99049,0.98685,0.98788,48.65136
+V5 all,threshold tau=0.7 delta=0.2,0.98749,0.98742,0.9962,0.96368,0.99131,0.98703,0.98803,49.11468
+V5 all,expected-F0.5 gamma=1.5,0.98722,0.98728,0.99558,0.96474,0.98497,0.98686,0.9879,50.26265
+"V5 all | depth 6, 600 rounds",threshold tau=0.75 delta=0.1,0.98741,0.9874,0.99669,0.96221,0.99204,0.98705,0.98793,48.05524
+"V5 all | depth 10, 600 rounds",threshold tau=0.7 delta=0.2,0.98748,0.98746,0.9962,0.96378,0.99074,0.98705,0.98809,49.26814
+"V5 all | depth 8, 1200 rounds",threshold tau=0.7 delta=0.3,0.98744,0.98749,0.99631,0.9636,0.99147,0.98708,0.98812,49.03795

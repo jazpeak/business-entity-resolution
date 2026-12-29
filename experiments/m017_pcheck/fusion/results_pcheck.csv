@@ -1,0 +1,4 @@
+variant,decoder,A1b_f05,B_f05,B_precision,B_recall,B_singleton_acc,B_f05_US,B_f05_India,B_empty_addr_found_pct
+A M015 as submitted,threshold tau=0.75 delta=0.0,0.9897,0.98966,0.99825,0.97079,0.99358,0.98905,0.99059,52.21626
+B no p-products,threshold tau=0.75 delta=0.0,0.98964,0.98969,0.99828,0.97081,0.99399,0.98911,0.99057,52.20741
+C no M001 p at all,threshold tau=0.7 delta=0.0,0.98959,0.98967,0.99805,0.97143,0.99204,0.98907,0.99058,52.75925
