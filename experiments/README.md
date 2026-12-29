@@ -11,7 +11,7 @@ Scores are macro F0.5 on the frozen holdoutB unless the table says otherwise. "O
 | [`b002_combined`](b002_combined) | Combining name, address and native-script streams | see its CSV |
 | [`b003_reverse_all`](b003_reverse_all) | Reverse search: every S2/S3 record looks for its best S1 | used by b004 |
 | [`b004_reranker`](b004_reranker) | LightGBM re-ranker over the blocking pool | oracle 0.9929 at ~6.8 candidates |
-| [`b005_dense`](b005_dense) | Fine-tuned multilingual-e5 retriever (**used in the final system**) | oracle up to 0.9987 with lexical streams |
+| [`b005_dense`](b005_dense) | Fine-tuned multilingual-e5 retriever (**used in the final system**) | oracle 0.9988 at top 10, up to 0.9993 at top 20 |
 | [`b006_france`](b006_france) | Label-free checks on the unseen country, France | diagnostic |
 | [`b007_address`](b007_address) | Address normalisation views and a house-number stream | oracle 0.9916 at best of the listed settings |
 | [`b008_ann`](b008_ann) | Approximate FAISS search against exact search (**IVF used in the final system**) | see its CSVs |

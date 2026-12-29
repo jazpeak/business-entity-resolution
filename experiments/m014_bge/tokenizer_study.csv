@@ -1,0 +1,37 @@
+tokenizer,slice,pairs,unk_per_1k_tokens,tokens_per_char,pairs_over_128_pct
+mDeBERTa-v3-base (current),US Latin,2000,0.0,0.332,0.0
+mDeBERTa-v3-base (current),India Latin,2000,0.0,0.34,0.25
+mDeBERTa-v3-base (current),India Devanagari,2000,0.02,0.373,0.45
+mDeBERTa-v3-base (current),India Telugu,2000,7.98,0.363,0.7
+mDeBERTa-v3-base (current),India Kannada,2000,7.94,0.374,1.05
+mDeBERTa-v3-base (current),India Tamil,1970,0.0,0.361,0.2
+mDeBERTa-v3-base (current),India Gujarati,1814,0.05,0.389,0.83
+mDeBERTa-v3-base (current),India Bengali,1711,0.0,0.376,0.29
+mDeBERTa-v3-base (current),India Malayalam,1123,0.92,0.374,0.71
+mDeBERTa-v3-base (current),India Oriya,431,1.56,0.508,3.94
+mDeBERTa-v3-base (current),India Gurmukhi,395,0.0,0.399,0.0
+mDeBERTa-v3-base (current),"France (test, S1 vs aux text)",2000,0.6,0.339,0.0
+bge-reranker-v2-m3,US Latin,2000,0.0,0.373,0.0
+bge-reranker-v2-m3,India Latin,2000,0.0,0.365,0.7
+bge-reranker-v2-m3,India Devanagari,2000,0.0,0.373,0.8
+bge-reranker-v2-m3,India Telugu,2000,0.0,0.35,0.8
+bge-reranker-v2-m3,India Kannada,2000,0.0,0.383,1.55
+bge-reranker-v2-m3,India Tamil,1970,0.0,0.393,0.61
+bge-reranker-v2-m3,India Gujarati,1814,0.0,0.389,1.16
+bge-reranker-v2-m3,India Bengali,1711,0.0,0.366,0.35
+bge-reranker-v2-m3,India Malayalam,1123,0.0,0.389,1.16
+bge-reranker-v2-m3,India Oriya,431,0.0,0.405,1.16
+bge-reranker-v2-m3,India Gurmukhi,395,0.0,0.417,0.0
+bge-reranker-v2-m3,"France (test, S1 vs aux text)",2000,0.0,0.368,0.0
+mmBERT-base,US Latin,2000,0.0,0.341,0.0
+mmBERT-base,India Latin,2000,0.0,0.349,0.85
+mmBERT-base,India Devanagari,2000,0.0,0.399,0.95
+mmBERT-base,India Telugu,2000,0.0,0.459,6.45
+mmBERT-base,India Kannada,2000,0.0,0.475,4.8
+mmBERT-base,India Tamil,1970,0.0,0.445,1.52
+mmBERT-base,India Gujarati,1814,0.0,0.466,2.43
+mmBERT-base,India Bengali,1711,0.0,0.451,2.57
+mmBERT-base,India Malayalam,1123,0.0,0.48,4.54
+mmBERT-base,India Oriya,431,0.0,0.582,8.12
+mmBERT-base,India Gurmukhi,395,0.0,0.477,0.25
+mmBERT-base,"France (test, S1 vs aux text)",2000,0.0,0.339,0.0
